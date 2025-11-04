@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Model files
+*.h5
+
+# Cache and temp files
+__pycache__/
+*.pyc
+
+# Data and zip files
+data/
+*.zip
